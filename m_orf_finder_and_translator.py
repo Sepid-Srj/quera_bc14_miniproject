@@ -17,14 +17,17 @@ def find_orfs(forward, reverse_complement):
             start = None
 
             for i in range(frame, len(tavali_rna) - 2, 3):
+
                 codon = tavali_rna[i : i + 3]
-                amino_asid = CODON_MAP[codon]
 
                 if start is None:
                     if codon == "AUG":
                         start = i
-                        protein = "M"
-                elif amino_asid == "STOP":
+                        protein = CODON_MAP[codon]
+                else:
+                    amino_asid = CODON_MAP[codon]
+
+                if amino_asid == "STOP":
                     reshte.append(
                         {"sequence": protein, "strand": name_reshte, "start_pos": start}
                     )

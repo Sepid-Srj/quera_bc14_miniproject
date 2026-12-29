@@ -27,12 +27,16 @@ def find_orfs(forward, reverse_complement):
                 else:
                     amino_asid = CODON_MAP[codon]
 
-                if amino_asid == "STOP":
-                    reshte.append(
-                        {"sequence": protein, "strand": name_reshte, "start_pos": start}
-                    )
-                    start = None
-                else:
-                    protein += amino_asid
+                    if amino_asid == "STOP":
+                        reshte.append(
+                            {
+                                "sequence": protein,
+                                "strand": name_reshte,
+                                "start_pos": start,
+                            }
+                        )
+                        start = None
+                    else:
+                        protein += amino_asid
 
     return reshte

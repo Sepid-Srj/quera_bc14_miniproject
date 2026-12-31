@@ -19,7 +19,7 @@ if __name__=="__main__":
         proteins=weight_calculator(orfs)
         all_proteins.extend(proteins)
     filtered_proteins=filter_and_annotator(all_proteins)
-    report=report_generator(filtered_proteins)
+    report=report_generator(filtered_proteins,proteins)
     print(report)
     
     

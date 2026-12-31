@@ -17,5 +17,5 @@ def pareser_and_validator(fasta):
             clean_sequence+=char
     if clean_sequence== str():
         return None
-    forward=({"id":header,"sequence":clean_sequence})
-    return forward    
+    return {"id":header,"sequence":clean_sequence}
+        

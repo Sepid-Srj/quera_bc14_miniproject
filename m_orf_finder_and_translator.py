@@ -1,7 +1,7 @@
 # Module 3 : ORF finder and
 
 
-from .codon_map import CODON_MAP
+from codon_map import CODON_MAP
 
 
 def find_orfs(forward, reverse_complement):

@@ -1,4 +1,4 @@
-from weight import AMINO_ACID_WEIGHTS
+from data.weight import AMINO_ACID_WEIGHTS
 
 def weight_calculator(proteins):
     results = []

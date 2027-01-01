@@ -1,4 +1,4 @@
-def report_generator(valid_proteins,result):
+def report_generator(valid_proteins,results):
     if valid_proteins==[]:
         return "NO valid proteins found."
     

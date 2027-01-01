@@ -1,9 +1,9 @@
-from m_parser_and_validator import pareser_and_validator
-from strands import generate_strands
-from m_orf_finder_and_translator import find_orfs
-from m_weight_calculator import weight_calculator
-from m_filter_and_annotator import filter_and_annotator
-from m_report_generator import report_generator
+from modules.m_parser_and_validator import pareser_and_validator
+from modules.strands import generate_strands
+from modules.m_orf_finder_and_translator import find_orfs
+from modules.m_weight_calculator import weight_calculator
+from modules.m_filter_and_annotator import filter_and_annotator
+from modules.m_report_generator import report_generator
 import sys
 
 if __name__=="__main__":

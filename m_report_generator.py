@@ -1,4 +1,4 @@
-def report_generator(valid_proteins,result):
+def report_generator(valid_proteins,results):
     if valid_proteins==[]:
         return "NO valid proteins found."
     
@@ -6,5 +6,5 @@ def report_generator(valid_proteins,result):
 
     report=("=====BioForge Analysis Report=====\nID | Length | MW (kDa) | Strand\n")
     for protein in sorted_proteins:
-        report+=(f"{protein["protein_ID"]} | {protein["length"]} | {float(protein["mw"]/1000,2)} | {result["strand"]}")
+        report+=(f"{protein["protein_id"]} | {protein["length"]} | {float(protein["mw"]/1000,2)} | {results["strand"]}")
     return report
